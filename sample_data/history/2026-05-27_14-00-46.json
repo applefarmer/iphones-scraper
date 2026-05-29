@@ -1,0 +1,578 @@
+{
+  "timestamp": "2026-05-27_14-00-46",
+  "products": {
+    "MG674AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "256 GB",
+        "ram": "8 GB",
+        "color": "Black",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 3799,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-black/p/100460151"
+      },
+      "jarir": null
+    },
+    "MG684AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "256 GB",
+        "ram": "8 GB",
+        "color": "White",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 3799,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-white/p/100460153"
+      },
+      "jarir": null
+    },
+    "MG694AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "256 GB",
+        "ram": "8 GB",
+        "color": "Mist Blue",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 3799,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-mist-blue/p/100460145"
+      },
+      "jarir": null
+    },
+    "MG6A4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "256 GB",
+        "ram": "8 GB",
+        "color": "Lavender",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 3799,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-lavender/p/100460146"
+      },
+      "jarir": null
+    },
+    "MG6C4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "256 GB",
+        "ram": "8 GB",
+        "color": "Sage",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 3799,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-256gb-sage/p/100460144"
+      },
+      "jarir": null
+    },
+    "MG6D4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "512 GB",
+        "ram": "8 GB",
+        "color": "Black",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 4799,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-512gb-black/p/100460150"
+      },
+      "jarir": null
+    },
+    "MG6E4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "512 GB",
+        "ram": "8 GB",
+        "color": "White",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 4799,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-512gb-white/p/100460170"
+      },
+      "jarir": null
+    },
+    "MG6F4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "512 GB",
+        "ram": "8 GB",
+        "color": "Mist Blue",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 4799,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-512gb-mist-blue/p/100460148"
+      },
+      "jarir": null
+    },
+    "MG6G4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "512 GB",
+        "ram": "8 GB",
+        "color": "Lavender",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 4799,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-512gb-lavender/p/100460168"
+      },
+      "jarir": null
+    },
+    "MG6H4AHA": {
+      "spec": {
+        "title": "iPhone 17",
+        "storage": "512 GB",
+        "ram": "8 GB",
+        "color": "Sage",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 4799,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-5g-6-3-inch-512gb-sage/p/100460173"
+      },
+      "jarir": null
+    },
+    "MG854AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 5199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-256gb-silver/p/100460643"
+      },
+      "jarir": null
+    },
+    "MG864AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 5199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-256gb-cosmic-orange/p/100460371"
+      },
+      "jarir": null
+    },
+    "MG874AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 5199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-256gb-deep-blue/p/100460369"
+      },
+      "jarir": null
+    },
+    "MG894AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 7299,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-512gb-silver/p/100460360"
+      },
+      "jarir": null
+    },
+    "MG8A4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 6199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-512gb-cosmic-orange/p/100460644"
+      },
+      "jarir": null
+    },
+    "MG8C4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 7299,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-512gb-deep-blue/p/100460646"
+      },
+      "jarir": null
+    },
+    "MG8D4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 7199,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-1-tb-silver/p/100460370"
+      },
+      "jarir": null
+    },
+    "MG8E4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 7199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-1-tb-cosmic-orange/p/100460359"
+      },
+      "jarir": null
+    },
+    "MG8F4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.3
+      },
+      "extra": {
+        "price": 7199,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-5g-6-3-inch-1-tb-deep-blue/p/100460372"
+      },
+      "jarir": null
+    },
+    "MFY84AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-256gb-silver/p/100462501"
+      },
+      "jarir": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666718"
+      }
+    },
+    "MFY94AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-256gb-cosmic-orange/p/100462502"
+      },
+      "jarir": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666736"
+      }
+    },
+    "MFYA4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "256 GB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-256gb-deep-blue/p/100462499"
+      },
+      "jarir": {
+        "price": 5699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666738"
+      }
+    },
+    "MFYC4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 6699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-512gb-silver/p/100462504"
+      },
+      "jarir": {
+        "price": 6699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666742"
+      }
+    },
+    "MFYC42BG": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": null,
+      "jarir": {
+        "price": 6699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666863.html"
+      }
+    },
+    "MFYD4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 6699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-512gb-cosmic-orange/p/100462507"
+      },
+      "jarir": {
+        "price": 6699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666743"
+      }
+    },
+    "MFYE4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 6699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-512gb-deep-blue/p/100462497"
+      },
+      "jarir": {
+        "price": 6699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666747"
+      }
+    },
+    "MFYE42BG": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "512 GB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.9
+      },
+      "extra": null,
+      "jarir": {
+        "price": 6699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666866.html"
+      }
+    },
+    "MFYF4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 8699,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-1-tb-silver/p/100462462"
+      },
+      "jarir": {
+        "price": 7699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666751"
+      }
+    },
+    "MFYF42BG": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": null,
+      "jarir": {
+        "price": 7699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666868.html"
+      }
+    },
+    "MFYG4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 7649,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-1-tb-cosmic-orange/p/100462458"
+      },
+      "jarir": {
+        "price": 7699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666752"
+      }
+    },
+    "MFYG42BG": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.9
+      },
+      "extra": null,
+      "jarir": {
+        "price": 7699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-666870.html"
+      }
+    },
+    "MFYH4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "1 TB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 8199,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-1-tb-deep-blue/p/100462453"
+      },
+      "jarir": {
+        "price": 7699,
+        "available": false,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666756"
+      }
+    },
+    "MFYJ4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "2 TB",
+        "ram": "12 GB",
+        "color": "Silver",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 10999,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-2-tb-silver/p/100462463"
+      },
+      "jarir": {
+        "price": 9699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666758"
+      }
+    },
+    "MFYK4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "2 TB",
+        "ram": "12 GB",
+        "color": "Cosmic Orange",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 9599,
+        "available": false,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-2-tb-cosmic-orange/p/100460645"
+      },
+      "jarir": {
+        "price": 9699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666762"
+      }
+    },
+    "MFYL4AHA": {
+      "spec": {
+        "title": "iPhone 17 Pro Max",
+        "storage": "2 TB",
+        "ram": "12 GB",
+        "color": "Deep Blue",
+        "screen_size_inch": 6.9
+      },
+      "extra": {
+        "price": 8099,
+        "available": true,
+        "link": "https://www.extra.com/en-sa/mobiles-tablets/mobiles/smartphone/apple-iphone-17-pro-max-5g-6-9-inch-2-tb-deep-blue/p/100462461"
+      },
+      "jarir": {
+        "price": 9699,
+        "available": true,
+        "link": "https://www.jarir.com/sa-en/apple-iphone-17-pro-max-smartphones-jpm1725.html?childSku=666766"
+      }
+    }
+  }
+}
